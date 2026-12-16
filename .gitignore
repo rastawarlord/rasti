@@ -1,0 +1,45 @@
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ---- Xcode: per-user state (never shared) ----
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+# Keep shared schemes so CI and teammates get the same build/test setup
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/xcshareddata/
+
+# ---- Build products ----
+build/
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+
+# ---- Swift Package Manager (no third-party packages, but Xcode may create these) ----
+.build/
+.swiftpm/
+
+# ---- Test & coverage output ----
+*.xcresult
+*.profraw
+*.profdata
+
+# ---- Local secrets / environment (never commit) ----
+*.p12
+*.mobileprovision
+*.cer
+.env
+.env.*
+
+# ---- Local working files (never commit) ----
+build-logs/
+.remember/
+*.zip

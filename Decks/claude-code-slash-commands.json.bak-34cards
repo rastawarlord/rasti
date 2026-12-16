@@ -1,0 +1,321 @@
+{
+  "format": "rasti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Claude Code Slash Commands",
+      "description": "Built-in commands from the Claude Code docs (code.claude.com/docs/en/commands). Front: the command. Back: what it does. Checked 2026-12-15; verify against the docs, since commands change between versions.",
+      "accentHex": "#D97757",
+      "badgeHex": "#FFD60A",
+      "surfaceStyle": "tinted",
+      "cards": [
+        {
+          "type": "basic",
+          "front": "/add-dir <path>",
+          "back": "Adds a working directory so Claude can read files there. Most .claude/ config is not loaded from it.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/agents",
+          "back": "Manages subagents: ask Claude to create one, or edit the subagent definition files in the .claude folder directly.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/branch [name]",
+          "back": "Branches the current conversation at this point to try another direction. The original stays available via /resume.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/clear",
+          "back": "Starts a new conversation with empty context. Project memory is kept.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/compact",
+          "back": "Summarizes the conversation to free context space while continuing the same session.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/config [key=value]",
+          "back": "Opens the Settings screen. Pass a key and value pair to set one directly, for example verbose=true.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/context",
+          "back": "Shows how much of the window is in use, as a colored grid, with suggestions for heavy tools and memory bloat.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/cost",
+          "back": "Shows token usage and spend for the current session.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/debug",
+          "back": "Turns on logging for this session and reads its log to troubleshoot issues.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/diff",
+          "back": "Shows the changes made so far in the working tree, including Claude's edits.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/doctor",
+          "back": "Runs a setup checkup for installation, settings, extensions and CLAUDE.md, and proposes fixes Claude applies after you approve.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/effort [level]",
+          "back": "Sets how hard Claude reasons: low up to xhigh, max, or auto. With no argument it prints the current level.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/exit",
+          "back": "Exits Claude Code. Alias: /quit.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/export [filename]",
+          "back": "Exports the conversation as plain text, to a file if you give a name.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/fast",
+          "back": "Toggles quick-output mode on or off.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/help",
+          "back": "Shows usage notes and the list of available commands.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/hooks",
+          "back": "Views hook configurations for tool calls and session events.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/init",
+          "back": "Generates a starter CLAUDE.md for the project. Then refine it with /memory.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/login",
+          "back": "Signs in to your Anthropic account.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/logout",
+          "back": "Signs out of your Anthropic account.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/mcp",
+          "back": "Manages connections to external tool servers and their sign-in. Opens the server list, or reconnect, enable or disable a server.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/memory",
+          "back": "Edits the CLAUDE.md project notes, turns automatic note-taking on or off, and views saved automatic notes.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/model [model]",
+          "back": "Switches which AI version answers, and saves it as the default for new sessions. With no argument, opens a picker.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/permissions",
+          "back": "Opens the allow, ask and deny rules for tool access, and manages working directories.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/plan [task]",
+          "back": "Enters planning mode before a large change. Add a task to start planning it right away.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/plugin",
+          "back": "Manages Claude Code plugins. Run with no argument for the menu, or use list, install, enable or disable.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/rename [name]",
+          "back": "Renames the current session. With no name, generates one from the conversation.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/resume",
+          "back": "Returns to an earlier conversation to continue it.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/review",
+          "back": "Alias of /code-review. Checks the current diff for correctness bugs.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/rewind",
+          "back": "Rolls code and conversation back to a checkpoint, or summarizes part of the conversation. Aliases: /checkpoint, /undo.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/status",
+          "back": "Shows the version, model, account and connectivity for this session.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/tasks",
+          "back": "Lists the background work in this session, including finished subagents. Alias: /bashes.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/theme",
+          "back": "Changes the color scheme, including light, dark and colorblind-accessible options.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        },
+        {
+          "type": "basic",
+          "front": "/vim",
+          "back": "Toggles the modal editing style used in the input box. You can also set it under Settings, Editor mode.",
+          "tags": [
+            "claude-code",
+            "slash-command"
+          ]
+        }
+      ]
+    }
+  ]
+}
