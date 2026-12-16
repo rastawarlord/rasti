@@ -25,3 +25,7 @@ Rasti/
   Views/        SwiftUI screens
 RastiTests/     Swift Testing suites
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
