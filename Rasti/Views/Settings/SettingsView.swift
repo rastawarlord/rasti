@@ -11,7 +11,7 @@ import SwiftData
 import SwiftUI
 
 struct SettingsView: View {
-    @AppStorage(AppTint.storageKey) private var appTintRaw = AppTint.standard.rawValue
+    @AppStorage(AppTint.storageKey) private var appTintRaw = AppTint.launchTint.rawValue
     @Environment(\.modelContext) private var context
     @Query private var preferences: [UserPreferences]
 

@@ -16,6 +16,17 @@ enum AppTint: String, CaseIterable, Identifiable {
 
     static let storageKey = "appTint"
 
+    /// The look the app opens in every time: light lavender (lavender colour in Light Mode).
+    /// Settings can still change it for the session; the next launch goes back to this.
+    static let launchTint: AppTint = .lavender
+    static let launchAppearance: AppearanceMode = .light
+
+    /// Called at launch. Sets the colour in UserDefaults and Light Mode in the preferences.
+    static func applyLaunchLook(defaults: UserDefaults = .standard, preferences: UserPreferences?) {
+        defaults.set(launchTint.rawValue, forKey: storageKey)
+        preferences?.appearance = launchAppearance
+    }
+
     var id: String { rawValue }
 
     var displayName: String {
@@ -67,7 +78,7 @@ enum AppTint: String, CaseIterable, Identifiable {
 /// Paints the app colour behind a tab's list or form. Used on each tab so the
 /// background shows through the system's own list background.
 struct AppPageBackground: ViewModifier {
-    @AppStorage(AppTint.storageKey) private var appTintRaw = AppTint.standard.rawValue
+    @AppStorage(AppTint.storageKey) private var appTintRaw = AppTint.launchTint.rawValue
     @Environment(\.colorScheme) private var colorScheme
 
     func body(content: Content) -> some View {

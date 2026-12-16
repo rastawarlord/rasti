@@ -68,6 +68,7 @@
 		A10CE790EF79782143B39A6C /* MixedModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCCA9BACF59FF815081EEB1F /* MixedModeTests.swift */; };
 		A35697F66E9BBF6DDC413AA1 /* GitHubBackupRows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F664F6EA817E186831E36C /* GitHubBackupRows.swift */; };
 		A40748BFD563844A0E09BB3D /* DeckExchange.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDAC37459468E36A9C662765 /* DeckExchange.swift */; };
+		A53990C9D799A03A8C3A8881 /* LaunchLookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842826F8DC3A3AC03EB05D54 /* LaunchLookTests.swift */; };
 		A87B41D401CD9D2468DEEC7A /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A12BCF0A95A0854E27ED16 /* AppConstants.swift */; };
 		AAABB4A6DB509DEBF11D48B2 /* DeckListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD25FEE2E260C931804631B4 /* DeckListView.swift */; };
 		AB02AB2FD2FC4DB112F9E803 /* CoverageGapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11EAE76C7515EF4CF8E03B89 /* CoverageGapTests.swift */; };
@@ -162,6 +163,7 @@
 		76AE8BE441DDF77B31E14221 /* AppTint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTint.swift; sourceTree = "<group>"; };
 		780CFF6301292549BF430FB6 /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
 		831B481551FC80DA37668546 /* NoteExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteExport.swift; sourceTree = "<group>"; };
+		842826F8DC3A3AC03EB05D54 /* LaunchLookTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchLookTests.swift; sourceTree = "<group>"; };
 		844C9456C6ED1AB5C79E15D9 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
 		85F092FF6259B74B455361FF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		871D18986475153C5C743C54 /* DeckStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckStats.swift; sourceTree = "<group>"; };
@@ -243,6 +245,7 @@
 				09AEA2DA2F57821FA8045314 /* DeckAndPreferencesTests.swift */,
 				67F986F142607A2692C0596C /* DeletionRuleTests.swift */,
 				18B9097C78F8C5FF8D2852A8 /* FlashcardScheduleStateTests.swift */,
+				842826F8DC3A3AC03EB05D54 /* LaunchLookTests.swift */,
 				C672711C666B1652C7EB2D16 /* SchemaComplianceTests.swift */,
 				0E91A24CE1A5F91A3BCEA66E /* StudyTypesTests.swift */,
 			);
@@ -692,6 +695,7 @@
 				C95AEFBB176A38AAC271CD47 /* ImportRoutingTests.swift in Sources */,
 				AD79660EA47F1CFB5D7E8E71 /* IntervalFormatterTests.swift in Sources */,
 				D991D27487D3746E52D250CD /* JournalDecodeTests.swift in Sources */,
+				A53990C9D799A03A8C3A8881 /* LaunchLookTests.swift in Sources */,
 				440C9EAA44FAE0652CF8AA04 /* MatchingEngineTests.swift in Sources */,
 				A10CE790EF79782143B39A6C /* MixedModeTests.swift in Sources */,
 				30E1CC80645E2C8BDE4CF4D4 /* NoteImportTests.swift in Sources */,

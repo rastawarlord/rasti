@@ -44,7 +44,7 @@ struct RootView: View {
     @Environment(\.colorScheme) private var colorScheme
     @Query(sort: \UserPreferences.createdAt) private var preferences: [UserPreferences]
     @State private var section: AppSection? = .notes
-    @AppStorage(AppTint.storageKey) private var appTintRaw = AppTint.standard.rawValue
+    @AppStorage(AppTint.storageKey) private var appTintRaw = AppTint.launchTint.rawValue
 
     private var appearance: AppearanceMode {
         UserPreferences.canonical(among: preferences)?.appearance ?? .dark
@@ -76,7 +76,10 @@ struct RootView: View {
             }
         }
         .task {
-            _ = try? UserPreferences.fetchOrCreate(in: modelContext)
+            // Rasti always opens in light lavender.
+            let prefs = try? UserPreferences.fetchOrCreate(in: modelContext)
+            AppTint.applyLaunchLook(preferences: prefs)
+            try? modelContext.save()
         }
     }
 
