@@ -406,8 +406,11 @@ struct NotesWorkspaceView: View {
                         .id("\(entry.id.uuidString)-\(editorRevision)")
                 } else {
                     ContentUnavailableView("No Note Selected", systemImage: "note.text")
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
                 }
             }
+            // Same lavender page as an open note, so the panel does not flash white.
+            .appPageBackground()
         case .decks:
             NavigationStack { DeckListView() }
         case .summary:
