@@ -1,0 +1,51 @@
+{
+  "format": "rasti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "CISSP 6 - Security Assessment and Testing",
+      "description": "Domain 6 of 8 (ISC2 CISSP exam outline, about 12% of the exam). Study aid written from standard CISSP content. Verify against the current ISC2 Official Study Guide before relying on it.",
+      "accentHex": "#3A6EA5",
+      "badgeHex": "#FFD60A",
+      "surfaceStyle": "tinted",
+      "cards": [
+        {"type": "basic", "front": "Vulnerability assessment", "back": "Identifies and ranks weaknesses. It does not try to exploit them.", "tags": ["cissp", "domain-6", "testing"]},
+        {"type": "basic", "front": "Penetration test", "back": "Authorized attempt to exploit weaknesses to show what an attacker could achieve.", "tags": ["cissp", "domain-6", "testing"]},
+        {"type": "basic", "front": "Rules of engagement (penetration test)", "back": "Written scope, permitted techniques, timing, and contacts agreed before testing starts.", "tags": ["cissp", "domain-6", "testing"]},
+        {"type": "basic", "front": "Black-box testing", "back": "The tester has no internal knowledge of the system.", "tags": ["cissp", "domain-6", "testing"]},
+        {"type": "basic", "front": "White-box testing", "back": "The tester has full knowledge of the internal design, source code and configuration.", "tags": ["cissp", "domain-6", "testing"]},
+        {"type": "basic", "front": "Gray-box testing", "back": "The tester has partial knowledge of the system.", "tags": ["cissp", "domain-6", "testing"]},
+        {"type": "basic", "front": "Static application security testing (SAST)", "back": "Analyzes source or compiled code without running it.", "tags": ["cissp", "domain-6", "code-testing"]},
+        {"type": "basic", "front": "Dynamic application security testing (DAST)", "back": "Tests a running application from the outside, such as by sending crafted requests.", "tags": ["cissp", "domain-6", "code-testing"]},
+        {"type": "basic", "front": "Interactive application security testing (IAST)", "back": "Instruments a running application to analyze behavior from inside during tests.", "tags": ["cissp", "domain-6", "code-testing"]},
+        {"type": "basic", "front": "Fuzzing", "back": "Feeding a program large amounts of random or malformed input to find crashes and faults.", "tags": ["cissp", "domain-6", "code-testing"]},
+        {"type": "basic", "front": "Code review", "back": "Manual or tool-assisted reading of source code to find security flaws.", "tags": ["cissp", "domain-6", "code-testing"]},
+        {"type": "basic", "front": "Regression testing", "back": "Re-running tests after a change to confirm existing functions still work.", "tags": ["cissp", "domain-6", "code-testing"]},
+        {"type": "basic", "front": "Synthetic transactions", "back": "Scripted test transactions that run continuously to measure a service's availability and performance.", "tags": ["cissp", "domain-6", "monitoring"]},
+        {"type": "basic", "front": "Key performance indicator (KPI)", "back": "A measure of how well a process or control is performing.", "tags": ["cissp", "domain-6", "metrics"]},
+        {"type": "basic", "front": "Key risk indicator (KRI)", "back": "A measure that signals rising risk exposure before a loss occurs.", "tags": ["cissp", "domain-6", "metrics"]},
+        {"type": "basic", "front": "Authenticated vulnerability scan vs unauthenticated", "back": "Authenticated scans log in to the target and see more detail. Unauthenticated scans see only what is exposed externally.", "tags": ["cissp", "domain-6", "scanning"]},
+        {"type": "basic", "front": "False positive (vulnerability scanning)", "back": "A reported finding that is not actually a vulnerability.", "tags": ["cissp", "domain-6", "scanning"]},
+        {"type": "basic", "front": "Common Vulnerabilities and Exposures (CVE)", "back": "A unique identifier for a publicly known vulnerability, such as CVE-2021-44228.", "tags": ["cissp", "domain-6", "scanning"]},
+        {"type": "basic", "front": "CVSS score range", "back": "0.0 to 10.0. Higher means more severe.", "tags": ["cissp", "domain-6", "scanning"]},
+        {"type": "basic", "front": "Common Weakness Enumeration (CWE)", "back": "A catalog of types of software weaknesses, as opposed to specific vulnerabilities.", "tags": ["cissp", "domain-6", "scanning"]},
+        {"type": "basic", "front": "Internal audit vs external audit", "back": "Internal audit reports to management or the board. External audit is an independent third party.", "tags": ["cissp", "domain-6", "audit"]},
+        {"type": "basic", "front": "SOC 1 report covers", "back": "Controls relevant to a service organization's financial reporting.", "tags": ["cissp", "domain-6", "audit"]},
+        {"type": "basic", "front": "SOC 2 report covers", "back": "Controls against the AICPA Trust Services Criteria: security, availability, processing integrity, confidentiality and privacy.", "tags": ["cissp", "domain-6", "audit"]},
+        {"type": "basic", "front": "SOC 3 report", "back": "A general-use summary of a SOC 2 report that can be shared publicly.", "tags": ["cissp", "domain-6", "audit"]},
+        {"type": "basic", "front": "Audit sampling", "back": "Testing a subset of items to draw a conclusion about the whole population.", "tags": ["cissp", "domain-6", "audit"]},
+        {"type": "basic", "front": "Continuous monitoring", "back": "Ongoing assessment of controls and risk, rather than a single point-in-time review.", "tags": ["cissp", "domain-6", "monitoring"]},
+        {"type": "basic", "front": "Capability Maturity Model Integration (CMMI) levels", "back": "Five levels: initial, managed, defined, quantitatively managed, optimizing.", "tags": ["cissp", "domain-6", "maturity"]},
+        {"type": "basic", "front": "Disaster recovery test: tabletop exercise", "back": "Team members walk through a scenario verbally, without touching systems.", "tags": ["cissp", "domain-6", "recovery-testing"]},
+        {"type": "basic", "front": "Disaster recovery test: parallel test", "back": "Recovery systems are brought up alongside production without shutting production down.", "tags": ["cissp", "domain-6", "recovery-testing"]},
+        {"type": "basic", "front": "Disaster recovery test: full interruption test", "back": "Production is shut down and switched to the recovery site. It is the most disruptive test.", "tags": ["cissp", "domain-6", "recovery-testing"]},
+        {"type": "basic", "front": "Red team vs blue team", "back": "Red team attacks to test defenses. Blue team defends and detects.", "tags": ["cissp", "domain-6", "testing"]},
+        {"type": "basic", "front": "Purple team", "back": "Red and blue teams work together to improve detection and response.", "tags": ["cissp", "domain-6", "testing"]},
+        {"type": "basic", "front": "Log review: purpose in assessment", "back": "Confirms that logging captures required events and that they are reviewed.", "tags": ["cissp", "domain-6", "monitoring"]},
+        {"type": "basic", "front": "Code coverage", "back": "The percentage of code executed by a test suite. It shows how much was tested, not whether tests are good.", "tags": ["cissp", "domain-6", "code-testing"]},
+        {"type": "basic", "front": "Mutation testing", "back": "Deliberately introduces small faults into code to check whether tests detect them.", "tags": ["cissp", "domain-6", "code-testing"]},
+        {"type": "basic", "front": "Security assessment: independence of auditors", "back": "Auditors should be independent of the process they assess, so their findings are objective.", "tags": ["cissp", "domain-6", "audit"]}
+      ]
+    }
+  ]
+}
