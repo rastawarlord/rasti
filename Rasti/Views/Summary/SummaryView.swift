@@ -43,6 +43,10 @@ struct SummaryView: View {
     var body: some View {
         NavigationStack {
             List {
+                Section {
+                    StudyChartsView(logs: logs, decks: decks, dayStartHour: dayStartHour)
+                }
+
                 FoldSection(title: "Today") {
                     LabeledContent("Cards reviewed", value: "\(todayLogs.count)")
                     LabeledContent("Retention (all time)") {

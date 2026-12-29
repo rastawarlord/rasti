@@ -27,10 +27,15 @@ struct RastiApp: App {
     var body: some Scene {
         WindowGroup {
             RootView(persistenceMode: stack.mode)
+                .task {
+                    DeckSeeder.run(into: stack.container.mainContext)
+                    DeckAutoImport.run(into: stack.container.mainContext)
+                }
         }
         .modelContainer(stack.container)
         .onChange(of: scenePhase) { _, phase in
             if phase == .background { BackupScheduler.scheduleNext() }
+            if phase == .active { DeckAutoImport.run(into: stack.container.mainContext) }
         }
     }
 }

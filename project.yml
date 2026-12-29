@@ -32,6 +32,8 @@ targets:
         NSMicrophoneUsageDescription: Rasti records voice notes only when you tap Record.
         NSSpeechRecognitionUsageDescription: Rasti turns a voice note into text only when you tap Transcribe.
         UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
         UIBackgroundModes:
           - remote-notification
           - fetch

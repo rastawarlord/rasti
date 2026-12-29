@@ -1,0 +1,49 @@
+{
+  "format": "rasti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "CISSP 1 - Security and Risk Management",
+      "description": "Domain 1 of 8 (ISC2 CISSP exam outline, about 15% of the exam). Study aid written from standard CISSP content. Verify against the current ISC2 Official Study Guide before relying on it.",
+      "accentHex": "#3A6EA5",
+      "badgeHex": "#FFD60A",
+      "surfaceStyle": "tinted",
+      "cards": [
+        {"type": "basic", "front": "What are the three goals of the CIA triad?", "back": "Confidentiality, integrity, availability.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Confidentiality", "back": "Protects information from disclosure to unauthorized parties.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Integrity", "back": "Protects data from unauthorized change and keeps it accurate and complete.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Availability", "back": "Ensures authorized users can access systems and data when needed.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Non-repudiation", "back": "Assurance that a party cannot credibly deny having performed an action, usually provided by digital signatures and logs.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Due care", "back": "Doing what a reasonable person would do to protect assets; the act of taking reasonable steps.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Due diligence", "back": "Investigating and understanding risks before acting, such as reviewing a vendor's security before signing.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Annualized loss expectancy (ALE) formula", "back": "ALE = SLE x ARO (single loss expectancy times annualized rate of occurrence).", "tags": ["cissp", "domain-1", "risk"]},
+        {"type": "basic", "front": "Single loss expectancy (SLE) formula", "back": "SLE = asset value (AV) x exposure factor (EF).", "tags": ["cissp", "domain-1", "risk"]},
+        {"type": "basic", "front": "Exposure factor (EF)", "back": "The percentage of an asset's value lost in a single incident.", "tags": ["cissp", "domain-1", "risk"]},
+        {"type": "basic", "front": "Annualized rate of occurrence (ARO)", "back": "The expected number of times per year a threat will cause a loss.", "tags": ["cissp", "domain-1", "risk"]},
+        {"type": "basic", "front": "Inherent risk", "back": "The risk that exists before any controls are applied.", "tags": ["cissp", "domain-1", "risk"]},
+        {"type": "basic", "front": "Residual risk", "back": "The risk that remains after controls are applied.", "tags": ["cissp", "domain-1", "risk"]},
+        {"type": "basic", "front": "The four risk response options", "back": "Mitigate (reduce), transfer (for example, insurance), accept, avoid.", "tags": ["cissp", "domain-1", "risk"]},
+        {"type": "basic", "front": "Quantitative risk analysis", "back": "Assigns numeric values, usually dollars, to assets, threats and losses.", "tags": ["cissp", "domain-1", "risk"]},
+        {"type": "basic", "front": "Qualitative risk analysis", "back": "Ranks risks on a descriptive scale such as high, medium and low.", "tags": ["cissp", "domain-1", "risk"]},
+        {"type": "basic", "front": "Principle of least privilege", "back": "Give users and processes only the access they need to do their job.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Separation of duties", "back": "No single person completes a critical process alone, so fraud needs collusion.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Job rotation", "back": "Moving staff between roles to reduce fraud and detect it sooner.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "Mandatory access control (MAC)", "back": "The system enforces labels set by policy; users cannot change access.", "tags": ["cissp", "domain-1"]},
+        {"type": "basic", "front": "(ISC)2 Code of Ethics: first canon", "back": "Protect society, the common good, necessary public trust and confidence, and the infrastructure.", "tags": ["cissp", "domain-1", "ethics"]},
+        {"type": "basic", "front": "Order of the (ISC)2 Code of Ethics canons", "back": "1. Protect society and the infrastructure. 2. Act honorably, honestly, justly, responsibly and legally. 3. Provide diligent and competent service to principals. 4. Advance and protect the profession. When canons conflict, follow the lower number.", "tags": ["cissp", "domain-1", "ethics"]},
+        {"type": "basic", "front": "GDPR: maximum fine", "back": "Up to 4% of annual global turnover or EUR 20 million, whichever is higher.", "tags": ["cissp", "domain-1", "law"]},
+        {"type": "basic", "front": "GDPR: breach notification deadline", "back": "Notify the supervisory authority within 72 hours of becoming aware of a personal data breach.", "tags": ["cissp", "domain-1", "law"]},
+        {"type": "basic", "front": "HIPAA protects what kind of data?", "back": "Protected health information (PHI) held by covered US healthcare entities and their business associates.", "tags": ["cissp", "domain-1", "law"]},
+        {"type": "basic", "front": "Sarbanes-Oxley (SOX) focus", "back": "Accuracy and integrity of financial reporting by public companies, including internal controls.", "tags": ["cissp", "domain-1", "law"]},
+        {"type": "basic", "front": "PCI DSS covers", "back": "Protection of payment cardholder data for organizations that store, process or transmit it.", "tags": ["cissp", "domain-1", "law"]},
+        {"type": "basic", "front": "Trade secret: how long is it protected?", "back": "As long as it stays secret and has value; protection is lost if it is disclosed.", "tags": ["cissp", "domain-1", "law"]},
+        {"type": "basic", "front": "Patent term (utility patent, US)", "back": "20 years from the filing date.", "tags": ["cissp", "domain-1", "law"]},
+        {"type": "basic", "front": "Security policy vs standard vs guideline vs procedure", "back": "Policy: high-level management intent (mandatory). Standard: specific mandatory requirements. Guideline: recommended, flexible. Procedure: step-by-step instructions.", "tags": ["cissp", "domain-1", "governance"]},
+        {"type": "basic", "front": "Data owner's role", "back": "Senior manager accountable for a dataset: classifies it and decides who may access it.", "tags": ["cissp", "domain-1", "governance"]},
+        {"type": "basic", "front": "Certification vs accreditation", "back": "Certification is a technical evaluation that a system meets requirements. Accreditation is management's formal decision to authorize operation, accepting the risk.", "tags": ["cissp", "domain-1", "governance"]},
+        {"type": "basic", "front": "Security awareness vs security training", "back": "Awareness changes attitudes and reminds people of risk. Training teaches skills for specific roles.", "tags": ["cissp", "domain-1", "governance"]},
+        {"type": "basic", "front": "Negligence (civil liability) requires", "back": "A duty of care, a breach of that duty, causation, and damages.", "tags": ["cissp", "domain-1", "law"]}
+      ]
+    }
+  ]
+}
