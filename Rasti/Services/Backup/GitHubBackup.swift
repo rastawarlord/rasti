@@ -72,6 +72,36 @@ struct GitHubBackup: Sendable {
         )
     }
 
+    /// True only if GitHub says the repository is private. Checked before any progress upload.
+    func isPrivate(token: String) async throws -> Bool {
+        guard let url = URL(string: "https://api.github.com/repos/\(owner)/\(repo)") else {
+            throw GitHubError.badURL
+        }
+        let (data, response) = try await URLSession.shared.data(
+            for: Self.request(url: url, method: "GET", token: token)
+        )
+        let status = (response as? HTTPURLResponse)?.statusCode ?? 0
+        guard status == 200 else { throw GitHubError.http(status) }
+        struct Repo: Decodable {
+            let isPrivate: Bool
+            enum CodingKeys: String, CodingKey { case isPrivate = "private" }
+        }
+        return try JSONDecoder().decode(Repo.self, from: data).isPrivate
+    }
+
+    /// Raw file bytes (works above the 1 MB limit of the JSON contents response). Nil if the file does not exist.
+    func downloadRaw(token: String) async throws -> Data? {
+        guard let url = contentsURL else { throw GitHubError.badURL }
+        var request = Self.request(url: url, method: "GET", token: token)
+        request.setValue("application/vnd.github.raw+json", forHTTPHeaderField: "Accept")
+        let (data, response) = try await URLSession.shared.data(for: request)
+        switch (response as? HTTPURLResponse)?.statusCode ?? 0 {
+        case 200: return data
+        case 404: return nil
+        case let status: throw GitHubError.http(status)
+        }
+    }
+
     func upload(_ data: Data, token: String, message: String) async throws {
         guard let url = contentsURL else { throw GitHubError.badURL }
 

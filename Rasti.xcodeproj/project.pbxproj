@@ -58,9 +58,11 @@
 		74263FE154704E604FA11D06 /* StudyTypesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E91A24CE1A5F91A3BCEA66E /* StudyTypesTests.swift */; };
 		744522C785AFD4935112D5C8 /* TestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E8CDB607402096C2405C09F /* TestSupport.swift */; };
 		76F7103F876FF6AAAA420503 /* AnkiEvernoteImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0A461C10C97241F9AA808B /* AnkiEvernoteImportTests.swift */; };
+		7758856FFDBCADEA3A7DC5CB /* ProgressSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F924E52B1B1DDF6342702 /* ProgressSyncTests.swift */; };
 		77BEE975F5787F267A914DB1 /* ClozeParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93E06348B98C8B9A2CE310CD /* ClozeParser.swift */; };
 		7BE3E2B9C497383C5EA7D58F /* Flashcard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB85CF539AB0A43849C49337 /* Flashcard.swift */; };
 		7D0C76C9FB46D345B557E097 /* DailyQuotaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36326B5A843B088322E2FCE5 /* DailyQuotaTests.swift */; };
+		7DAE39CDFA89FB3ADF128AB2 /* ProgressSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0DDB7451A589E2189B7DDE3 /* ProgressSync.swift */; };
 		7F940F3326C07EF09DED9C48 /* BackupScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0275D8D7B3EB0DE4B050566A /* BackupScheduler.swift */; };
 		830DE71E57539121FD6A6692 /* QuizletImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A72943DCDD8CA37911C260B6 /* QuizletImportView.swift */; };
 		839337938BBEDA827C438200 /* ClozeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1FD44F1760FE5B16D28553E /* ClozeRenderer.swift */; };
@@ -159,6 +161,7 @@
 		34F109C16A419FC9E2237F49 /* CardContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardContent.swift; sourceTree = "<group>"; };
 		36326B5A843B088322E2FCE5 /* DailyQuotaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyQuotaTests.swift; sourceTree = "<group>"; };
 		38B7077896C60525C1D53E8D /* DeckSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckSeeder.swift; sourceTree = "<group>"; };
+		390F924E52B1B1DDF6342702 /* ProgressSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressSyncTests.swift; sourceTree = "<group>"; };
 		3E8CDB607402096C2405C09F /* TestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestSupport.swift; sourceTree = "<group>"; };
 		3F0A461C10C97241F9AA808B /* AnkiEvernoteImportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnkiEvernoteImportTests.swift; sourceTree = "<group>"; };
 		45293617B82A361004F3B586 /* DeckBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckBoardView.swift; sourceTree = "<group>"; };
@@ -205,6 +208,7 @@
 		AB85CF539AB0A43849C49337 /* Flashcard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flashcard.swift; sourceTree = "<group>"; };
 		AD25FEE2E260C931804631B4 /* DeckListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckListView.swift; sourceTree = "<group>"; };
 		AD4DA06F16EB7CCB7B371B9F /* QuizEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizEngineTests.swift; sourceTree = "<group>"; };
+		B0DDB7451A589E2189B7DDE3 /* ProgressSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressSync.swift; sourceTree = "<group>"; };
 		B1687BF6CB7833C4D3D3BA23 /* Rasti.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Rasti.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B774CE2665DF4934B027E58F /* SeededGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeededGenerator.swift; sourceTree = "<group>"; };
 		BAD4DD6D975F6F1372C7678C /* UserPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPreferences.swift; sourceTree = "<group>"; };
@@ -521,6 +525,7 @@
 				7633651FDA9610CE1F72CC4F /* NoteImportTests.swift */,
 				196048DA4924C8E3B7F7CCC8 /* OrientationTests.swift */,
 				29F4BF80A6E21C672C02B050 /* PersistenceControllerTests.swift */,
+				390F924E52B1B1DDF6342702 /* ProgressSyncTests.swift */,
 				6E87BD496FD14B5BA4B60E16 /* QuizletImportTests.swift */,
 				EB5FF3D9A5BB07B786B18008 /* SlashCommandDeckTests.swift */,
 				C40F190532B97B4FC07E96DC /* StudyInsightsTests.swift */,
@@ -618,6 +623,7 @@
 				E3E2DA8F067F1B6C959E9D99 /* BackupService.swift */,
 				DDAC37459468E36A9C662765 /* DeckExchange.swift */,
 				50B1E1BE0B723ADDCD4AF2F2 /* GitHubBackup.swift */,
+				B0DDB7451A589E2189B7DDE3 /* ProgressSync.swift */,
 			);
 			path = Backup;
 			sourceTree = "<group>";
@@ -764,6 +770,7 @@
 				30E1CC80645E2C8BDE4CF4D4 /* NoteImportTests.swift in Sources */,
 				300B37BFC394830F7F7D2BEF /* OrientationTests.swift in Sources */,
 				173D29D7C8DCEAB837E9E63F /* PersistenceControllerTests.swift in Sources */,
+				7758856FFDBCADEA3A7DC5CB /* ProgressSyncTests.swift in Sources */,
 				3A014FE5DD3B33FD4E265564 /* QuizEngineTests.swift in Sources */,
 				95167DC84294224AE639A3E9 /* QuizletImportTests.swift in Sources */,
 				174B01A06A8359C7891A89C7 /* SM2SchedulerTests.swift in Sources */,
@@ -828,6 +835,7 @@
 				08F6F86F35A5B17FFA16CCDF /* NotesWorkspaceView.swift in Sources */,
 				C127AA803229EBDFF7D37A07 /* PersistenceController.swift in Sources */,
 				7235B5E543E90175CFA87D1D /* PhoneHomeView.swift in Sources */,
+				7DAE39CDFA89FB3ADF128AB2 /* ProgressSync.swift in Sources */,
 				5DA599EFA3D6FBC527630806 /* QuizEngine.swift in Sources */,
 				715435210E0D340C4C61FA29 /* QuizletImport.swift in Sources */,
 				830DE71E57539121FD6A6692 /* QuizletImportView.swift in Sources */,

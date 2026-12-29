@@ -28,8 +28,11 @@ struct RastiApp: App {
         WindowGroup {
             RootView(persistenceMode: stack.mode)
                 .task {
+                    // Order matters: restore progress first (fresh install), then seed and import, then back up.
+                    _ = await ProgressSync.restoreIfEmpty(container: stack.container)
                     DeckSeeder.run(into: stack.container.mainContext)
                     DeckAutoImport.run(into: stack.container.mainContext)
+                    _ = await ProgressSync.backupNow(container: stack.container)
                 }
         }
         .modelContainer(stack.container)

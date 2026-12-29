@@ -63,6 +63,7 @@ enum BackupScheduler {
             _ = try await BackupService.runBackup(deckData: deckData, deckCount: decks.count,
                                                   owner: owner, repo: repo,
                                                   token: token, stamp: stamp)
+            _ = await ProgressSync.backupNow(container: container)
             return true
         } catch {
             return false

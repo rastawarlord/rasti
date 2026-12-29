@@ -45,6 +45,8 @@ struct SummaryView: View {
             List {
                 Section {
                     StudyChartsView(logs: logs, decks: decks, dayStartHour: dayStartHour)
+                        .listRowBackground(Color.clear)
+                        .listRowInsets(EdgeInsets(top: 6, leading: 12, bottom: 6, trailing: 12))
                 }
 
                 FoldSection(title: "Today") {

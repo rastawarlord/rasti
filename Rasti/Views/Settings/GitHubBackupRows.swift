@@ -10,6 +10,7 @@ import SwiftData
 import SwiftUI
 
 struct GitHubBackupRows: View {
+    @Environment(\.modelContext) private var modelContext
     @Query(sort: \Deck.name) private var decks: [Deck]
     @AppStorage("github.owner") private var owner = "rastawarlord"
     @AppStorage("github.repo") private var repo = "rasti-decks"
@@ -110,8 +111,19 @@ struct GitHubBackupRows: View {
                 token: token, stamp: stamp)
             status = "Backed up \(result.decks) deck(s) and \(result.notes) note(s) to \(owner)/\(repo)."
                 + (result.skippedAudio > 0 ? " \(result.skippedAudio) voice note(s) were over 1 MB and not uploaded." : "")
+            status += " " + progressStatus(await ProgressSync.backupNow(container: modelContext.container))
         } catch {
             status = error.localizedDescription
+        }
+    }
+
+    private func progressStatus(_ outcome: ProgressSync.BackupOutcome) -> String {
+        switch outcome {
+        case .noToken: "Progress was not saved: no token."
+        case .unchanged: "Progress is already up to date."
+        case .uploaded(let s): "Progress saved: \(s.logCount) reviews, \(s.cardCount) cards."
+        case .skippedRemoteNewer(let s): "Progress not saved: the backup already has newer progress (\(s.logCount) reviews)."
+        case .failed(let message): "Progress not saved: \(message)"
         }
     }
 }

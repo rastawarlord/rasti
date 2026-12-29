@@ -4,6 +4,60 @@ Each item lists what it does, the risks, and what changes in the code.
 
 ---
 
+## Built (pending device restore test): study progress backup and restore
+
+**Status:** built and unit-tested (200 tests pass). The backup part is working on the phone and
+iPad. The delete-and-reinstall restore test was blocked: after the uninstall, iOS needs the
+developer profile trusted again before the app launches.
+
+**What is saved:** all decks (including archived), every card, each card's schedule state, and
+every review log with its original IDs. Stored in the PRIVATE repo `rastawarlord/rasti-decks` as
+`progress/rasti-progress.json`. It is never written to the public `rasti` repo.
+
+**When:** on launch, after each deck backup, and from Settings > Back up decks now. It uploads only
+when something changed.
+
+**Restore:** on launch, only when the store has no decks and no reviews (a fresh install). Original
+IDs are kept, so review logs still link to their cards. It runs before the CISSP seeds, so seeded
+decks match restored ones by name and are not duplicated.
+
+**Guards:**
+- The repo must report `private: true` before every upload.
+- An upload is skipped if the remote copy has newer activity or more reviews than this device.
+- Files over 900 KB are not uploaded (GitHub's contents API limit), and the app says so.
+
+**Not covered yet:** notes (`journal.json`) and voice notes. The existing deck backup saves
+them, but the restore does not bring them back. Their local copy is in the Documents exports folder.
+
+---
+
+## Planned (not built): iCloud sync with CloudKit, after the Apple Developer account
+
+**Blocked on:** the paid Apple Developer Program ($99 a year). This is the user's decision. Nothing
+here is built until the account exists.
+
+**Goal:** decks and study progress follow the user across iPhone and iPad, using the user's own
+iCloud.
+
+**Plan:**
+1. Add the iCloud capability with CloudKit and a container (for example `iCloud.com.rastawarlord.rasti`).
+   SwiftData's `cloudKitDatabase: .private(...)` option turns on sync for the existing models.
+2. The schema already passes the CloudKit rules (`CloudKit schema compliance` test: no unique
+   constraints, optional relationships, no Deny delete rule). Keep that test as the guard.
+3. Conflicts: CloudKit uses last-writer-wins per record. A review written on both devices at once
+   can lose one entry. Keep the GitHub backup as a second copy, and keep the "never overwrite newer"
+   rule for it.
+4. Seed duplicates: each device would seed its own deck IDs, so a second device can end up with two
+   copies of CISSP. Fix by de-duplicating by deck name after sync, or by seeding on one device only.
+5. Migration: turn sync on in a test copy of the store first. Check the counts before and after.
+6. Test: two devices, edits made offline on each, then reconnect. Check no review is lost and no deck
+   is duplicated.
+
+**Risks to warn about before building:** the account costs $99 a year, and enabling sync moves the
+user's data to iCloud. The local store must be backed up before the switch.
+
+---
+
 ## Built: bundled decks persist through updates and reinstalls (top priority)
 
 **Status:** built, in the 2026-12-29 build on iPhone and iPad.
