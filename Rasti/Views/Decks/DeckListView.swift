@@ -103,7 +103,6 @@ struct DeckListView: View {
                         Button("Import Anki or Tab File", systemImage: "doc.text") { importingAnki = true }
                         Button("Import Steps by App", systemImage: "questionmark.circle") { showingImportGuide = true }
                         Divider()
-                        Button("Add Starter Deck", systemImage: "sparkles", action: addStarterDeck)
                         Button("Export All Decks", systemImage: "square.and.arrow.up", action: exportAll)
                             .disabled(allDecks.isEmpty)
                     }
@@ -147,25 +146,6 @@ struct DeckListView: View {
             } message: {
                 Text(message ?? "")
             }
-        }
-    }
-
-    /// Imports the bundled Claude Code slash-command deck, once.
-    private func addStarterDeck() {
-        if allDecks.contains(where: { $0.name == "Claude Code Slash Commands" }) {
-            message = "The starter deck is already in your library."
-            return
-        }
-        guard let url = Bundle.main.url(forResource: "claude-code-slash-commands", withExtension: "json") else {
-            message = "The starter deck file is missing from the app."
-            return
-        }
-        do {
-            let data = try Data(contentsOf: url)
-            let report = try DeckExchange.importDecks(from: data, into: context)
-            message = "Added the starter deck with \(report.cardsCreated) cards."
-        } catch {
-            message = "The starter deck could not be added: \(error.localizedDescription)"
         }
     }
 

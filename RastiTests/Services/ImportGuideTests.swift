@@ -83,13 +83,15 @@ struct ImportGuideTests {
         #expect(ImportSource.detect(filename: "noext") == nil)
     }
 
-    @Test("The bundled starter deck is detected as a Rasti deck file")
+    @Test("A Rasti deck file (the sample at the repo root) is detected as a deck file")
     func starterDeckDetected() throws {
-        let url = try #require(Bundle(for: BundleToken.self).url(forResource: "claude-code-slash-commands", withExtension: "json")
-            ?? Bundle.main.url(forResource: "claude-code-slash-commands", withExtension: "json"))
+        // The sample lives in Decks/ at the repo root. It is not shipped in the app.
+        let root = URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent()   // Services
+            .deletingLastPathComponent()   // RastiTests
+            .deletingLastPathComponent()   // repo root
+        let url = root.appendingPathComponent("Decks/claude-code-slash-commands.json")
         let head = String(decoding: try Data(contentsOf: url).prefix(200), as: UTF8.self)
         #expect(ImportSource.detect(filename: url.lastPathComponent, head: head) == .rastiDeck)
     }
 }
-
-private final class BundleToken {}

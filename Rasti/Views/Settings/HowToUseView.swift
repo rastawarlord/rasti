@@ -132,7 +132,6 @@ struct HowToUseView: View {
         GuideSection(title: "Importing decks", lines: [
             "Import Deck File (in Decks, More) reads a Rasti deck file (.json) made by Export All Decks.",
             "Import from Quizlet (in Decks, More) takes text copied from Quizlet's Export box.",
-            "Add Starter Deck (in Decks, More) adds the bundled starter deck, once.",
             "Import Anki or Tab File (in Decks, More) makes one new deck from a file. Each line is a card: front, a tab, then back. Anki's Notes in Plain Text export works as it is.",
         ]),
         GuideSection(title: "Quizlet: step by step", lines: [

@@ -90,4 +90,31 @@ struct DeckSeederTests {
         #expect(ledger.stringArray(forKey: DeckSeeder.ledgerKey) == nil)
         #expect(try store.context.fetchCount(FetchDescriptor<Deck>()) == 0)
     }
+
+    @Test("The app bundle ships no deck files")
+    func noBundledDecks() {
+        #expect(DeckSeeder.bundledSeedFiles().isEmpty)
+        #expect(Bundle.main.url(forResource: "claude-code-slash-commands", withExtension: "json") == nil)
+    }
+
+    @Test("A launch with no bundled seeds keeps existing decks untouched")
+    func launchKeepsExistingDecks() throws {
+        // Stands in for decks already on a device from an earlier install or import.
+        let existing = Deck(name: "Kept Deck", deckDescription: "", theme: DeckTheme.default, sortOrder: 0, now: now)
+        store.context.insert(existing)
+        try store.context.save()
+        let ledger = makeLedger()
+
+        // The same calls RastiApp makes on every launch, with no bundled seeds.
+        let seed = DeckSeeder.run(into: store.context, files: [], ledger: ledger, now: now)
+        let emptyDocs = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        try FileManager.default.createDirectory(at: emptyDocs, withIntermediateDirectories: true)
+        let auto = DeckAutoImport.run(into: store.context, documents: emptyDocs, now: now)
+
+        #expect(seed == DeckSeedResult())
+        #expect(auto.decksCreated == 0)
+        let decks = try store.context.fetch(FetchDescriptor<Deck>())
+        #expect(decks.map(\.name) == ["Kept Deck"])
+        #expect(ledger.stringArray(forKey: DeckSeeder.ledgerKey) == nil)
+    }
 }

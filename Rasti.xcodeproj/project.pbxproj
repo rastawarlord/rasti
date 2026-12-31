@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		01EE35E07F18E8A6B1498C09 /* StudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0051665B13889DE6FFC0366 /* StudyView.swift */; };
-		04B3A5DC6B09ED97E037B77D /* seed-cissp-08-software-development-security.json in Resources */ = {isa = PBXBuildFile; fileRef = 2DAE7B5B68EA3691FDFD9FAB /* seed-cissp-08-software-development-security.json */; };
 		0680D1278CF6DACD244E35EA /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3E2DA8F067F1B6C959E9D99 /* BackupService.swift */; };
 		08F6F86F35A5B17FFA16CCDF /* NotesWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C63A9CA9E51B64628A097E1F /* NotesWorkspaceView.swift */; };
 		09166D34071A721CEB231776 /* DeckSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38B7077896C60525C1D53E8D /* DeckSeeder.swift */; };
@@ -24,9 +23,7 @@
 		22425D0FB1BE3BB74616C904 /* SeededGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B774CE2665DF4934B027E58F /* SeededGenerator.swift */; };
 		23BEE631BD070CC5D8548AE2 /* AnkiImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAF82E4C00B1BC512B85D8DB /* AnkiImport.swift */; };
 		2919EC5684F5C998022AF323 /* ImportGuideTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15DE04625F5F339A00F6744 /* ImportGuideTests.swift */; };
-		29E5246922EC014FB15C889F /* seed-cissp-06-security-assessment-and-testing.json in Resources */ = {isa = PBXBuildFile; fileRef = 9FA5EAA503266CF699213401 /* seed-cissp-06-security-assessment-and-testing.json */; };
 		2BA7357EA1B41701AFBB221D /* DeckStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871D18986475153C5C743C54 /* DeckStats.swift */; };
-		2DD0A6CB1AD246802BAB5E1D /* seed-cissp-05-identity-and-access-management.json in Resources */ = {isa = PBXBuildFile; fileRef = 51A5D00D3A6DD150DA6DA99F /* seed-cissp-05-identity-and-access-management.json */; };
 		300B37BFC394830F7F7D2BEF /* OrientationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196048DA4924C8E3B7F7CCC8 /* OrientationTests.swift */; };
 		30E1CC80645E2C8BDE4CF4D4 /* NoteImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7633651FDA9610CE1F72CC4F /* NoteImportTests.swift */; };
 		3187204E739F3AFE79F87BC6 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC377A0F6167F70B83722174 /* Color+Hex.swift */; };
@@ -69,10 +66,8 @@
 		8493F09AF886E9DBADE23345 /* DeckAutoImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC63C01D5FC1DDD778722410 /* DeckAutoImport.swift */; };
 		857AB37B9751469B2ABBF4CC /* GitHubBackupTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C1118290EF13F8A7D482B6 /* GitHubBackupTests.swift */; };
 		8A6B4529F7CE868E0638D6C9 /* ClozeSummaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8956FFAAE7EBED9BA671E8 /* ClozeSummaryTests.swift */; };
-		8AD757CA4ADAC2AA23CD19A0 /* seed-cissp-04-communication-and-network-security.json in Resources */ = {isa = PBXBuildFile; fileRef = A0B49C85AE79A1117189BEEB /* seed-cissp-04-communication-and-network-security.json */; };
 		95167DC84294224AE639A3E9 /* QuizletImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E87BD496FD14B5BA4B60E16 /* QuizletImportTests.swift */; };
 		9AB0ACCB826F93EAB18CB93B /* DeckTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21CF28EB33460398DE2ECEE1 /* DeckTheme.swift */; };
-		9DAD7490878F7DEB325627DC /* seed-cissp-01-security-and-risk-management.json in Resources */ = {isa = PBXBuildFile; fileRef = 74A23FDA4DEB0BA3930B4AA4 /* seed-cissp-01-security-and-risk-management.json */; };
 		A0189A24966350496D62BD15 /* CardItemResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = D512D8BACFEF3F936B4DBFCF /* CardItemResolver.swift */; };
 		A08B9B9604C45A80E5E4DB41 /* StudyInsights.swift in Sources */ = {isa = PBXBuildFile; fileRef = F98D224EC5DE53E3AAA84032 /* StudyInsights.swift */; };
 		A10CE790EF79782143B39A6C /* MixedModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCCA9BACF59FF815081EEB1F /* MixedModeTests.swift */; };
@@ -86,13 +81,10 @@
 		AB3CFFDF6B0015E011000AED /* JournalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AA97546364CD8EEE8952160 /* JournalStore.swift */; };
 		AC2E0E677659C476F25EEC41 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E408194CCC46C5C3216ACD11 /* Assets.xcassets */; };
 		AC47DFDA22C045F80EA3E5ED /* NotebookLayoutPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7553CFB232CB86217CE6DBE7 /* NotebookLayoutPreview.swift */; };
-		ACA0FDADD1158CC3358C0AC7 /* seed-cissp-03-security-architecture-and-engineering.json in Resources */ = {isa = PBXBuildFile; fileRef = 011C642A059CDC334487D62C /* seed-cissp-03-security-architecture-and-engineering.json */; };
 		AD79660EA47F1CFB5D7E8E71 /* IntervalFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B8FE271B627A68F84E9AFEF /* IntervalFormatterTests.swift */; };
 		AE37A5DF1410B72FD0AAA6D9 /* CardContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34F109C16A419FC9E2237F49 /* CardContent.swift */; };
 		AE501A416C114DD527CCB2EE /* SchedulerSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57E57953AC2D1917AF9E28FC /* SchedulerSettings.swift */; };
 		B0E3C2AF2670BD77FC89944D /* DailyQuota.swift in Sources */ = {isa = PBXBuildFile; fileRef = F34E5465A0A862D41F639F87 /* DailyQuota.swift */; };
-		B578DCB8D15034214B0B5A9F /* claude-code-slash-commands.json in Resources */ = {isa = PBXBuildFile; fileRef = E082448D9EF79D472B42F22B /* claude-code-slash-commands.json */; };
-		B633BF0C1B4434173FDF8503 /* seed-cissp-02-asset-security.json in Resources */ = {isa = PBXBuildFile; fileRef = 87C7A8F57B3AE701CF744CA5 /* seed-cissp-02-asset-security.json */; };
 		B7D5D511F0DE51C92F43757C /* DeckSeederTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A61C89D735B7D53974FF27 /* DeckSeederTests.swift */; };
 		BC5750282E61EDEF5182B753 /* AppTint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76AE8BE441DDF77B31E14221 /* AppTint.swift */; };
 		BD34F397BF856C78B1DC6B54 /* HowToUseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66A559DA94E0909913B8F939 /* HowToUseView.swift */; };
@@ -102,7 +94,6 @@
 		C95AEFBB176A38AAC271CD47 /* ImportRoutingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6272B5814956E11BA38E47DA /* ImportRoutingTests.swift */; };
 		CE78A714D4D0260815FB3C92 /* FoldSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 968757D90E20ABB4407E2CC0 /* FoldSection.swift */; };
 		CF9F17C3097D133752A3D8FB /* ClozeSegmentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE97934DC33E565259E594CB /* ClozeSegmentTests.swift */; };
-		D23C454930B206D03A5121CB /* seed-cissp-07-security-operations.json in Resources */ = {isa = PBXBuildFile; fileRef = DE72839802C53F4405E64869 /* seed-cissp-07-security-operations.json */; };
 		D306F9D7B57670104118771C /* ImportGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 312042F1081EBB2324658D9B /* ImportGuideView.swift */; };
 		D803F4786992EBFC48932EE1 /* SchemaComplianceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C672711C666B1652C7EB2D16 /* SchemaComplianceTests.swift */; };
 		D991D27487D3746E52D250CD /* JournalDecodeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C79107E253A73441C13EBB /* JournalDecodeTests.swift */; };
@@ -133,7 +124,6 @@
 /* Begin PBXFileReference section */
 		0069608701F32291C2CD5FC9 /* NoteImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteImport.swift; sourceTree = "<group>"; };
 		00C89924E4E341D8DCA6CBEC /* ImportGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportGuide.swift; sourceTree = "<group>"; };
-		011C642A059CDC334487D62C /* seed-cissp-03-security-architecture-and-engineering.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seed-cissp-03-security-architecture-and-engineering.json"; sourceTree = "<group>"; };
 		0275D8D7B3EB0DE4B050566A /* BackupScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupScheduler.swift; sourceTree = "<group>"; };
 		03F664F6EA817E186831E36C /* GitHubBackupRows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubBackupRows.swift; sourceTree = "<group>"; };
 		06F5DC1F9EB830D6E7144C92 /* StudySessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudySessionTests.swift; sourceTree = "<group>"; };
@@ -152,7 +142,6 @@
 		21CF28EB33460398DE2ECEE1 /* DeckTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckTheme.swift; sourceTree = "<group>"; };
 		267D704F88AAAB2E8F49397B /* CardScheduleState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardScheduleState.swift; sourceTree = "<group>"; };
 		29F4BF80A6E21C672C02B050 /* PersistenceControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceControllerTests.swift; sourceTree = "<group>"; };
-		2DAE7B5B68EA3691FDFD9FAB /* seed-cissp-08-software-development-security.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seed-cissp-08-software-development-security.json"; sourceTree = "<group>"; };
 		2DF63CB8E62F51774ABFF5B2 /* MatchingEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchingEngineTests.swift; sourceTree = "<group>"; };
 		2ECB95C7C4D0D9F3E7C9881B /* SchedulingSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchedulingSnapshot.swift; sourceTree = "<group>"; };
 		302AA43F818D5B620A5FAFFF /* MatchingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchingEngine.swift; sourceTree = "<group>"; };
@@ -168,7 +157,6 @@
 		468D395A86C46827CFB89CC9 /* NotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesView.swift; sourceTree = "<group>"; };
 		4EA14EC28C4EF7A4D0313F6F /* SM2Scheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SM2Scheduler.swift; sourceTree = "<group>"; };
 		50B1E1BE0B723ADDCD4AF2F2 /* GitHubBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubBackup.swift; sourceTree = "<group>"; };
-		51A5D00D3A6DD150DA6DA99F /* seed-cissp-05-identity-and-access-management.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seed-cissp-05-identity-and-access-management.json"; sourceTree = "<group>"; };
 		5532EA69082A44732678D19A /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
 		55D7E2E5D3EFC7223136F9CC /* CardScheduleState+Snapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CardScheduleState+Snapshot.swift"; sourceTree = "<group>"; };
 		57E57953AC2D1917AF9E28FC /* SchedulerSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchedulerSettings.swift; sourceTree = "<group>"; };
@@ -181,7 +169,6 @@
 		6845204FB61FC5F1D69D7C79 /* QuizEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizEngine.swift; sourceTree = "<group>"; };
 		6B8FE271B627A68F84E9AFEF /* IntervalFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntervalFormatterTests.swift; sourceTree = "<group>"; };
 		6E87BD496FD14B5BA4B60E16 /* QuizletImportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizletImportTests.swift; sourceTree = "<group>"; };
-		74A23FDA4DEB0BA3930B4AA4 /* seed-cissp-01-security-and-risk-management.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seed-cissp-01-security-and-risk-management.json"; sourceTree = "<group>"; };
 		7553CFB232CB86217CE6DBE7 /* NotebookLayoutPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookLayoutPreview.swift; sourceTree = "<group>"; };
 		7633651FDA9610CE1F72CC4F /* NoteImportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteImportTests.swift; sourceTree = "<group>"; };
 		76AE8BE441DDF77B31E14221 /* AppTint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTint.swift; sourceTree = "<group>"; };
@@ -192,15 +179,12 @@
 		85F092FF6259B74B455361FF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		871D18986475153C5C743C54 /* DeckStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckStats.swift; sourceTree = "<group>"; };
 		875C65E2EEDBA358B1ADDB35 /* CardEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardEditorView.swift; sourceTree = "<group>"; };
-		87C7A8F57B3AE701CF744CA5 /* seed-cissp-02-asset-security.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seed-cissp-02-asset-security.json"; sourceTree = "<group>"; };
 		8D4BA664938D54672D26A272 /* EvernoteImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvernoteImport.swift; sourceTree = "<group>"; };
 		8D6F714D2D3E703AAEB5EF23 /* StudyTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyTypes.swift; sourceTree = "<group>"; };
 		9046841C009A0937F6242148 /* RastiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RastiApp.swift; sourceTree = "<group>"; };
 		93E06348B98C8B9A2CE310CD /* ClozeParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClozeParser.swift; sourceTree = "<group>"; };
 		968757D90E20ABB4407E2CC0 /* FoldSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoldSection.swift; sourceTree = "<group>"; };
 		9786A876FE9C3A849926A2AA /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
-		9FA5EAA503266CF699213401 /* seed-cissp-06-security-assessment-and-testing.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seed-cissp-06-security-assessment-and-testing.json"; sourceTree = "<group>"; };
-		A0B49C85AE79A1117189BEEB /* seed-cissp-04-communication-and-network-security.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seed-cissp-04-communication-and-network-security.json"; sourceTree = "<group>"; };
 		A15DE04625F5F339A00F6744 /* ImportGuideTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportGuideTests.swift; sourceTree = "<group>"; };
 		A4C79107E253A73441C13EBB /* JournalDecodeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalDecodeTests.swift; sourceTree = "<group>"; };
 		A72943DCDD8CA37911C260B6 /* QuizletImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizletImportView.swift; sourceTree = "<group>"; };
@@ -227,9 +211,7 @@
 		D49368D6B298660575C6CACE /* VoiceNotes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceNotes.swift; sourceTree = "<group>"; };
 		D512D8BACFEF3F936B4DBFCF /* CardItemResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardItemResolver.swift; sourceTree = "<group>"; };
 		DDAC37459468E36A9C662765 /* DeckExchange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckExchange.swift; sourceTree = "<group>"; };
-		DE72839802C53F4405E64869 /* seed-cissp-07-security-operations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seed-cissp-07-security-operations.json"; sourceTree = "<group>"; };
 		DE97934DC33E565259E594CB /* ClozeSegmentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClozeSegmentTests.swift; sourceTree = "<group>"; };
-		E082448D9EF79D472B42F22B /* claude-code-slash-commands.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "claude-code-slash-commands.json"; sourceTree = "<group>"; };
 		E3E2DA8F067F1B6C959E9D99 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupService.swift; sourceTree = "<group>"; };
 		E408194CCC46C5C3216ACD11 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		E6410D6C909ACA198220B4EC /* ClozeParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClozeParserTests.swift; sourceTree = "<group>"; };
@@ -254,7 +236,6 @@
 				3C9D6FF295D8BE3E729A82C4 /* Engines */,
 				65842D27B6C57D53A3739094 /* Models */,
 				9F2E9612AC8D33DF94E19D20 /* Resources */,
-				129D1878FC511531A115257E /* Seeds */,
 				394FA98D68E152D78E7CBC7C /* Services */,
 				3FDE9CAAE8D0567E8B863EC8 /* ViewModels */,
 				35E2B1B1E8A48EE1A3BAD362 /* Views */,
@@ -272,21 +253,6 @@
 				D49368D6B298660575C6CACE /* VoiceNotes.swift */,
 			);
 			path = Journal;
-			sourceTree = "<group>";
-		};
-		129D1878FC511531A115257E /* Seeds */ = {
-			isa = PBXGroup;
-			children = (
-				74A23FDA4DEB0BA3930B4AA4 /* seed-cissp-01-security-and-risk-management.json */,
-				87C7A8F57B3AE701CF744CA5 /* seed-cissp-02-asset-security.json */,
-				011C642A059CDC334487D62C /* seed-cissp-03-security-architecture-and-engineering.json */,
-				A0B49C85AE79A1117189BEEB /* seed-cissp-04-communication-and-network-security.json */,
-				51A5D00D3A6DD150DA6DA99F /* seed-cissp-05-identity-and-access-management.json */,
-				9FA5EAA503266CF699213401 /* seed-cissp-06-security-assessment-and-testing.json */,
-				DE72839802C53F4405E64869 /* seed-cissp-07-security-operations.json */,
-				2DAE7B5B68EA3691FDFD9FAB /* seed-cissp-08-software-development-security.json */,
-			);
-			path = Seeds;
 			sourceTree = "<group>";
 		};
 		1A55CD7ACF0AA53EADBC42C6 /* Models */ = {
@@ -539,7 +505,6 @@
 			isa = PBXGroup;
 			children = (
 				E408194CCC46C5C3216ACD11 /* Assets.xcassets */,
-				E082448D9EF79D472B42F22B /* claude-code-slash-commands.json */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -728,15 +693,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				AC2E0E677659C476F25EEC41 /* Assets.xcassets in Resources */,
-				B578DCB8D15034214B0B5A9F /* claude-code-slash-commands.json in Resources */,
-				9DAD7490878F7DEB325627DC /* seed-cissp-01-security-and-risk-management.json in Resources */,
-				B633BF0C1B4434173FDF8503 /* seed-cissp-02-asset-security.json in Resources */,
-				ACA0FDADD1158CC3358C0AC7 /* seed-cissp-03-security-architecture-and-engineering.json in Resources */,
-				8AD757CA4ADAC2AA23CD19A0 /* seed-cissp-04-communication-and-network-security.json in Resources */,
-				2DD0A6CB1AD246802BAB5E1D /* seed-cissp-05-identity-and-access-management.json in Resources */,
-				29E5246922EC014FB15C889F /* seed-cissp-06-security-assessment-and-testing.json in Resources */,
-				D23C454930B206D03A5121CB /* seed-cissp-07-security-operations.json in Resources */,
-				04B3A5DC6B09ED97E037B77D /* seed-cissp-08-software-development-security.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

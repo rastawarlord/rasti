@@ -13,8 +13,8 @@
 //    at the right cards and decks.
 //  - Never overwrite newer data: an upload is skipped when the remote copy has
 //    newer activity, or more reviews, than this device.
-//  - Restore runs before the CISSP seeds, so seeded decks match restored ones by
-//    name and nothing is duplicated.
+//  - Restore runs before any bundled seeds, so seeded decks match restored ones
+//    by name and nothing is duplicated. (The app ships no seeds now.)
 //
 
 import Foundation
